@@ -1,10 +1,10 @@
-# DFIR Investigation — Windows Compromise Analysis
+# DFIR Investigation - Windows Compromise Analysis
 
-Final project component — Cybersecurity Bootcamp at Purwadhika (Job Connector, Batch JCCSAH-002).
+Final project component 1 | Cybersecurity Bootcamp at Purwadhika (Job Connector, Batch JCCSAH-002).
 
 ## Overview
 
-Investigated a compromised Windows machine in a controlled lab environment (TryHackMe room). The machine was already breached when the investigation began — the goal was to reconstruct what happened from raw evidence alone, using only native Windows artifacts.
+Investigated a compromised Windows machine in a controlled lab environment (TryHackMe room). The machine was already breached when the investigation began, the goal was to reconstruct what happened from raw evidence alone, using only native Windows artifacts.
 
 The investigation reconstructed a complete attack kill chain, from initial access to command-and-control, and documented 9 findings mapped to MITRE ATT&CK.
 
@@ -18,14 +18,14 @@ The investigation reconstructed a complete attack kill chain, from initial acces
 ## Tools & Techniques
 
 - **Kali Linux** (VirtualBox) with OpenVPN + RDP access to the target
-- **Windows Event Viewer** — privileged logon analysis (Event 4672/4624)
-- **Task Scheduler** — malicious persistence tasks
+- **Windows Event Viewer** privileged logon analysis (Event 4672/4624)
+- **Task Scheduler** malicious persistence tasks
 - **Registry (Run keys)**, **hosts file**, **Windows Firewall rules**
-- **netstat** — live process & C2 connection analysis
+- **netstat** live process & C2 connection analysis
 
 ## Key Findings
 
-Reconstructed kill chain: **webshell upload → privilege escalation → credential theft (mimikatz) → multi-layer persistence → C2 beacon**
+Reconstructed kill chain: **webshell upload -> privilege escalation -> credential theft (mimikatz) -> multi-layer persistence -> C2 beacon**
 
 | # | Finding | MITRE ATT&CK |
 |---|---------|--------------|
@@ -37,7 +37,7 @@ Reconstructed kill chain: **webshell upload → privilege escalation → credent
 | 6 | Backdoor firewall rule disguised as "development" allowing inbound traffic | T1562.004 |
 | 7 | DNS poisoning redirecting trusted domains to C2 infrastructure | T1071 |
 
-A key pattern across the intrusion: **masquerading at every layer** — attacker artifacts were named to look like legitimate system activity (fake "update" tasks, "clean file system" maintenance, "development" firewall rule).
+A key pattern across the intrusion: **masquerading at every layer**, attacker artifacts were named to look like legitimate system activity (fake "update" tasks, "clean file system" maintenance, "development" firewall rule).
 
 ## Skills Demonstrated
 
@@ -68,4 +68,4 @@ A key pattern across the intrusion: **masquerading at every layer** — attacker
 
 ## Deliverable
 
-Findings were consolidated into a professional 47-slide report including risk assessments, IoCs, a full attack timeline, and per-finding remediation recommendations — presented to an examiner panel.
+Findings were consolidated into a professional 47-slide report including risk assessments, IoCs, a full attack timeline, and per-finding remediation recommendations and presented to an examiner panel.
