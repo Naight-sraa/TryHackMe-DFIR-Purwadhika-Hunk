@@ -1,6 +1,6 @@
-# DFIR Investigation - Windows Compromise Analysis
+# DFIR Investigation — Windows Compromise Analysis
 
-Final project component X | Cybersecurity Bootcamp at Purwadhika (Job Connector, Batch JCCSAH-002).
+Final project component — Cybersecurity Bootcamp at Purwadhika (Job Connector, Batch JCCSAH-002).
 
 ## Overview
 
@@ -38,6 +38,33 @@ Reconstructed kill chain: **webshell upload → privilege escalation → credent
 | 7 | DNS poisoning redirecting trusted domains to C2 infrastructure | T1071 |
 
 A key pattern across the intrusion: **masquerading at every layer** — attacker artifacts were named to look like legitimate system activity (fake "update" tasks, "clean file system" maintenance, "development" firewall rule).
+
+## Skills Demonstrated
+
+- Windows artifact analysis: Event Viewer, Task Scheduler, Registry, hosts file, firewall rules
+- Attack kill-chain reconstruction and timeline building
+- MITRE ATT&CK mapping and threat classification
+- Professional incident reporting with risk assessment and remediation
+
+## Evidence
+
+### 1. Persistence via Registry Run Key
+<img width="1512" height="982" alt="01-run-key-persistence-badr-vbs" src="https://github.com/user-attachments/assets/27d3263b-1ffc-4419-815f-2c4f86ba161f" />
+
+### 2. Rogue Admin Accounts (Guest & Jenny)
+<img width="1512" height="982" alt="02-rogue-admin-accounts-guest-jenny" src="https://github.com/user-attachments/assets/11a3853d-dfc7-4dfa-9368-bf202b15f14c" />
+
+### 3. Jenny Account Created During Compromise (Password Last Set 3/2/2019)
+<img width="1512" height="982" alt="03-jenny-account-created-during-compromise" src="https://github.com/user-attachments/assets/4a062ca4-c837-45bc-8588-9e576891a71f" />
+
+### 4. Malicious Scheduled Task "Clean File System" — powercat Reverse Shell
+<img width="1512" height="982" alt="04-malicious-task-clean-file-system-powercat" src="https://github.com/user-attachments/assets/f9f94bc2-e660-4ef0-b679-2d395213f849" />
+
+### 5. Beacon Task "fshupdate22" — Compromise Date Evidence
+<img width="1512" height="982" alt="05-beacon-task-fshupdate22-compromise-date" src="https://github.com/user-attachments/assets/f5d7a2cf-4895-470f-a472-2bbd96c889a4" />
+
+### 6. DNS Poisoning — Hosts File Redirecting google.com to C2
+<img width="1512" height="982" alt="06-dns-poisoning-hosts-file-c2" src="https://github.com/user-attachments/assets/77216534-03e4-43ea-89c4-943eb70c14a6" />
 
 ## Deliverable
 
