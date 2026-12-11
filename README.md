@@ -1,6 +1,6 @@
 # DFIR Investigation - Windows Compromise Analysis
 
-Final project component | Cybersecurity Bootcamp at Purwadhika (Job Connector, Batch JCCSAH-002).
+Final project component X | Cybersecurity Bootcamp at Purwadhika (Job Connector, Batch JCCSAH-002).
 
 ## Overview
 
